@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 5f9b3643c0f0b79418830d62bc5b69ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2591473997127613528
+    second: Atqdist-TLCW_0
+  - first:
+      213: 8448332433383375345
+    second: Atqdist-TLCW_1
+  - first:
+      213: -4579921507912574130
+    second: Atqdist-TLCW_2
+  - first:
+      213: -667029907321525477
+    second: Atqdist-TLCW_3
+  - first:
+      213: 5122476863130292771
+    second: Atqdist-TLCW_4
+  - first:
+      213: -9099549089170025762
+    second: Atqdist-TLCW_5
+  - first:
+      213: -8116513254589763324
+    second: Atqdist-TLCW_6
+  - first:
+      213: 3113008774822790412
+    second: Atqdist-TLCW_7
+  - first:
+      213: 3444563846363366567
+    second: Atqdist-TLCW_8
+  - first:
+      213: 8010205339856026014
+    second: Atqdist-TLCW_9
+  - first:
+      213: 5617385558438371334
+    second: Atqdist-TLCW_10
+  - first:
+      213: -7908125430282181658
+    second: Atqdist-TLCW_11
+  - first:
+      213: -2367502757284467811
+    second: Atqdist-TLCW_12
+  - first:
+      213: 5594250927538150278
+    second: Atqdist-TLCW_13
+  - first:
+      213: 2107777646982285257
+    second: Atqdist-TLCW_14
+  - first:
+      213: 5723523449441224114
+    second: Atqdist-TLCW_15
+  - first:
+      213: 5665753267499552818
+    second: Atqdist-TLCW_16
+  - first:
+      213: -7281136876371480556
+    second: Atqdist-TLCW_17
+  - first:
+      213: -118738681089811768
+    second: Atqdist-TLCW_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Atqdist-TLCW_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 18
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a30c8c312c390cd0800000000000000
+      internalID: -2591473997127613528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 18
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f14a3446918e3570800000000000000
+      internalID: 8448332433383375345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 18
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b13bd67a9d070c0800000000000000
+      internalID: -4579921507912574130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_3
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 18
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1be98755db3eb6f0800000000000000
+      internalID: -667029907321525477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_4
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 85
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322d9052191b61740800000000000000
+      internalID: 5122476863130292771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_5
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 85
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed29acb9058e7b180800000000000000
+      internalID: -9099549089170025762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_6
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 76
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4017d65b23a5c5f80800000000000000
+      internalID: -8116513254589763324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_7
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 84
+        width: 21
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c058cfdbcf0a33b20800000000000000
+      internalID: 3113008774822790412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_8
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 68
+        width: 85
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a444a4719c8dcf20800000000000000
+      internalID: 3444563846363366567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_9
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 83
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e993e041157f92f60800000000000000
+      internalID: 8010205339856026014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_10
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 84
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600e0293766f4fd40800000000000000
+      internalID: 5617385558438371334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_11
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 68
+        width: 84
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e32cc8f1d1b04290800000000000000
+      internalID: -7908125430282181658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_12
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 83
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b2d4b29c0f42fd0800000000000000
+      internalID: -2367502757284467811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_13
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 86
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b9f483495c2ad40800000000000000
+      internalID: 5594250927538150278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_14
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 68
+        width: 87
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c743e93a94504d10800000000000000
+      internalID: 2107777646982285257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_15
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 79
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b50093b04a0e6f40800000000000000
+      internalID: 5723523449441224114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_16
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 74
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d15e049cc0ae40800000000000000
+      internalID: 5665753267499552818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_17
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 74
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41071ea869434fa90800000000000000
+      internalID: -7281136876371480556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Atqdist-TLCW_18
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 74
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca1b847cc72a5ef0800000000000000
+      internalID: -118738681089811768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fa50045c8c3cfc44db04a383387e12e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":133.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Atqdist-TLCW_0: -2591473997127613528
+      Atqdist-TLCW_1: 8448332433383375345
+      Atqdist-TLCW_10: 5617385558438371334
+      Atqdist-TLCW_11: -7908125430282181658
+      Atqdist-TLCW_12: -2367502757284467811
+      Atqdist-TLCW_13: 5594250927538150278
+      Atqdist-TLCW_14: 2107777646982285257
+      Atqdist-TLCW_15: 5723523449441224114
+      Atqdist-TLCW_16: 5665753267499552818
+      Atqdist-TLCW_17: -7281136876371480556
+      Atqdist-TLCW_18: -118738681089811768
+      Atqdist-TLCW_2: -4579921507912574130
+      Atqdist-TLCW_3: -667029907321525477
+      Atqdist-TLCW_4: 5122476863130292771
+      Atqdist-TLCW_5: -9099549089170025762
+      Atqdist-TLCW_6: -8116513254589763324
+      Atqdist-TLCW_7: 3113008774822790412
+      Atqdist-TLCW_8: 3444563846363366567
+      Atqdist-TLCW_9: 8010205339856026014
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

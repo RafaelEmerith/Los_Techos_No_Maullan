@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 5d47205871753444c871daa0c4866d5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1465233810960627759
+    second: ataqdist-Play_0
+  - first:
+      213: -8308974163045137144
+    second: ataqdist-Play_1
+  - first:
+      213: 3144178678302471194
+    second: ataqdist-Play_2
+  - first:
+      213: 2731519456013881688
+    second: ataqdist-Play_3
+  - first:
+      213: 1486749474572040405
+    second: ataqdist-Play_4
+  - first:
+      213: 3227648564940808273
+    second: ataqdist-Play_5
+  - first:
+      213: 5726686738961429967
+    second: ataqdist-Play_6
+  - first:
+      213: 5216314786446952221
+    second: ataqdist-Play_7
+  - first:
+      213: -709417648093559636
+    second: ataqdist-Play_8
+  - first:
+      213: 8532106973878278139
+    second: ataqdist-Play_9
+  - first:
+      213: -6217594767673804222
+    second: ataqdist-Play_10
+  - first:
+      213: 780251477676502916
+    second: ataqdist-Play_11
+  - first:
+      213: -1832934909220089865
+    second: ataqdist-Play_12
+  - first:
+      213: 7305583311991142698
+    second: ataqdist-Play_13
+  - first:
+      213: 2992208378207062719
+    second: ataqdist-Play_14
+  - first:
+      213: 4738767412912310098
+    second: ataqdist-Play_15
+  - first:
+      213: 6196989049873002890
+    second: ataqdist-Play_16
+  - first:
+      213: 5429428826508913389
+    second: ataqdist-Play_17
+  - first:
+      213: 9071641212293226746
+    second: ataqdist-Play_18
+  - first:
+      213: 7827593197583323123
+    second: ataqdist-Play_19
+  - first:
+      213: 5920306703010349366
+    second: ataqdist-Play_20
+  - first:
+      213: -8284946254353915212
+    second: ataqdist-Play_21
+  - first:
+      213: -5866068921653609492
+    second: ataqdist-Play_22
+  - first:
+      213: 5023712178183640364
+    second: ataqdist-Play_23
+  - first:
+      213: -8162000932112856455
+    second: ataqdist-Play_24
+  - first:
+      213: 1965100410743844640
+    second: ataqdist-Play_25
+  - first:
+      213: -4076290574166969576
+    second: ataqdist-Play_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ataqdist-Play_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 12
+        width: 86
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7ccc0bc917aabe0800000000000000
+      internalID: -1465233810960627759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 12
+        width: 89
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805cbc3850890bc80800000000000000
+      internalID: -8308974163045137144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_2
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 12
+        width: 89
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14739e69dd52ab20800000000000000
+      internalID: 3144178678302471194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_3
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 13
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85196c8197e48e520800000000000000
+      internalID: 2731519456013881688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_4
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 61
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d87ddd15cef1a410800000000000000
+      internalID: 1486749474572040405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 48
+        width: 50
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150a81dd449eacc20800000000000000
+      internalID: 3227648564940808273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_6
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 66
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc57cbf6f37497f40800000000000000
+      internalID: 5726686738961429967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 43
+        width: 68
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17c9ca39a2146840800000000000000
+      internalID: 5216314786446952221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_8
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 67
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca48dff5864a726f0800000000000000
+      internalID: -709417648093559636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_9
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 43
+        width: 70
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7d5a37612286670800000000000000
+      internalID: 8532106973878278139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_10
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 67
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ab973408aa6b9a0800000000000000
+      internalID: -6217594767673804222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_11
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 43
+        width: 70
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fa162c59204da00800000000000000
+      internalID: 780251477676502916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_12
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 56
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff068f496b1096e0800000000000000
+      internalID: -1832934909220089865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_13
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 56
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29f04cc055a26560800000000000000
+      internalID: 7305583311991142698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_14
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbacaf4aaa5768920800000000000000
+      internalID: 2992208378207062719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_15
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 52
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257c5dfdadb73c140800000000000000
+      internalID: 4738767412912310098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_16
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 57
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a817aa235b0200650800000000000000
+      internalID: 6196989049873002890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_17
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 57
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea645950c4395b40800000000000000
+      internalID: 5429428826508913389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_18
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 52
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af028847e91f4ed70800000000000000
+      internalID: 9071641212293226746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 57
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffc7347a8231ac60800000000000000
+      internalID: 7827593197583323123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_20
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 57
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631cb4a4497292250800000000000000
+      internalID: 5920306703010349366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_21
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 52
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b22806f645f50d80800000000000000
+      internalID: -8284946254353915212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_22
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebb0e04569879ea0800000000000000
+      internalID: -5866068921653609492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_23
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 48
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25907afb9fc7b540800000000000000
+      internalID: 5023712178183640364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_24
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a8109756fbabe80800000000000000
+      internalID: -8162000932112856455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_25
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f6c5a7960754b10800000000000000
+      internalID: 1965100410743844640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ataqdist-Play_26
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 45
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8133185e15b1e67c0800000000000000
+      internalID: -4076290574166969576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f0191eb596526f409d87a0b87f717fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ataqdist-Play_0: -1465233810960627759
+      ataqdist-Play_1: -8308974163045137144
+      ataqdist-Play_10: -6217594767673804222
+      ataqdist-Play_11: 780251477676502916
+      ataqdist-Play_12: -1832934909220089865
+      ataqdist-Play_13: 7305583311991142698
+      ataqdist-Play_14: 2992208378207062719
+      ataqdist-Play_15: 4738767412912310098
+      ataqdist-Play_16: 6196989049873002890
+      ataqdist-Play_17: 5429428826508913389
+      ataqdist-Play_18: 9071641212293226746
+      ataqdist-Play_19: 7827593197583323123
+      ataqdist-Play_2: 3144178678302471194
+      ataqdist-Play_20: 5920306703010349366
+      ataqdist-Play_21: -8284946254353915212
+      ataqdist-Play_22: -5866068921653609492
+      ataqdist-Play_23: 5023712178183640364
+      ataqdist-Play_24: -8162000932112856455
+      ataqdist-Play_25: 1965100410743844640
+      ataqdist-Play_26: -4076290574166969576
+      ataqdist-Play_3: 2731519456013881688
+      ataqdist-Play_4: 1486749474572040405
+      ataqdist-Play_5: 3227648564940808273
+      ataqdist-Play_6: 5726686738961429967
+      ataqdist-Play_7: 5216314786446952221
+      ataqdist-Play_8: -709417648093559636
+      ataqdist-Play_9: 8532106973878278139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

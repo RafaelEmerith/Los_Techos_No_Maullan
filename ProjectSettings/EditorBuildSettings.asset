@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuInicial.unity
+    guid: 5f718d999306af94e8905a420a1061bc
+  - enabled: 1
+    path: Assets/Scenes/AnimacionEntrada.unity
+    guid: 60a809202a898d14f88010aebeb32c99
+  - enabled: 1
+    path: Assets/Scenes/1erPelea.unity
+    guid: 336cafade2c80084fbbfee00454e98e3
+  - enabled: 1
+    path: Assets/Scenes/2daPelea.unity
+    guid: f87ec8b0d975586498af79485dc795a9
+  - enabled: 1
+    path: Assets/Scenes/Animation_EntradaCasa.unity
+    guid: 503e942fbc153c5488b12624b0ed06e5
+  - enabled: 1
+    path: Assets/Scenes/3erPelea.unity
+    guid: 35471b7a4218f8141a828a7474fc59fd
+  - enabled: 1
+    path: Assets/Scenes/Animation_HuidaCloacas.unity
+    guid: db6ee66513aa26c43b77c302c0ee6bbf
+  - enabled: 1
+    path: Assets/Scenes/4taPelea.unity
+    guid: 3bfb5ed11dc731640bf48f8d36bfb674
+  - enabled: 1
+    path: Assets/Scenes/Animation_Marquesa.unity
+    guid: 9bf030d9cc0abb545ae16a5c8053b1a6
+  - enabled: 1
+    path: Assets/Scenes/BossFight.unity
+    guid: df0f17afcb685414fb747419e737db7a
+  - enabled: 1
+    path: Assets/Scenes/Animation_Linea12.unity
+    guid: 346dbe036759dcb44ba18b227047fcfe
+  - enabled: 1
+    path: Assets/Scenes/Animation_FinalScene.unity
+    guid: 4e7eedc58a820f040aad7095e527318b
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

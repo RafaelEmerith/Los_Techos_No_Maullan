@@ -1,0 +1,270 @@
+fileFormatVersion: 2
+guid: 081d4822b7b6d3945ac51615d443133e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4202094102943677018
+    second: "Da\xF1o-Bingus_0"
+  - first:
+      213: 7628333082103215829
+    second: "Da\xF1o-Bingus_1"
+  - first:
+      213: 8403130734584544356
+    second: "Da\xF1o-Bingus_2"
+  - first:
+      213: 4578323259136929492
+    second: "Da\xF1o-Bingus_3"
+  - first:
+      213: -5467117160560094702
+    second: "Da\xF1o-Bingus_4"
+  - first:
+      213: 5149202738012391955
+    second: "Da\xF1o-Bingus_5"
+  - first:
+      213: -156440014150897760
+    second: "Da\xF1o-Bingus_6"
+  - first:
+      213: -4650825094061743498
+    second: "Da\xF1o-Bingus_7"
+  - first:
+      213: 3734759445033188458
+    second: "Da\xF1o-Bingus_8"
+  - first:
+      213: -3683599859670263929
+    second: "Da\xF1o-Bingus_9"
+  - first:
+      213: 426854951791883899
+    second: "Da\xF1o-Bingus_10"
+  - first:
+      213: -2641850258957628050
+    second: "Da\xF1o-Bingus_11"
+  - first:
+      213: -6972492436000060144
+    second: "Da\xF1o-Bingus_12"
+  - first:
+      213: -3897937947066642341
+    second: "Da\xF1o-Bingus_13"
+  - first:
+      213: -2297974897524433340
+    second: "Da\xF1o-Bingus_14"
+  - first:
+      213: 585011994972287764
+    second: "Da\xF1o-Bingus_15"
+  - first:
+      213: -5299164589995116910
+    second: "Da\xF1o-Bingus_16"
+  - first:
+      213: 778815388597937215
+    second: "Da\xF1o-Bingus_17"
+  - first:
+      213: 1206798905678404370
+    second: "Da\xF1o-Bingus_18"
+  - first:
+      213: -314875758898115387
+    second: "Da\xF1o-Bingus_19"
+  - first:
+      213: 8015165787044167323
+    second: "Da\xF1o-Bingus_20"
+  - first:
+      213: 1485549928364434113
+    second: "Da\xF1o-Bingus_21"
+  - first:
+      213: -5668835041541742952
+    second: "Da\xF1o-Bingus_22"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Da\xF1o-Bingus_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 148
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ab8bea256d05a30800000000000000
+      internalID: 4202094102943677018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Da\xF1o-Bingus_1"
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 148
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d67f1385884dd960800000000000000
+      internalID: 7628333082103215829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Da\xF1o-Bingus_2"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 148
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c3414a1eaed9470800000000000000
+      internalID: 8403130734584544356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e177d7d303944004daafe6dc19b53c2f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":148.0,"y":123.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Da\xF1o-Bingus_0": 4202094102943677018
+      "Da\xF1o-Bingus_1": 7628333082103215829
+      "Da\xF1o-Bingus_2": 8403130734584544356
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
